@@ -1,5 +1,6 @@
 import "./counter.css";
 import { useState } from "react";
+import App from "../App";
 
 function CounterControls({count, countInc, countDec}) {
     

@@ -1,6 +1,8 @@
 import "./cart.css";
 import { useState } from "react";
 
+import App from "../App";
+
 function CartSummary({cartCount}) {
 
   return (
