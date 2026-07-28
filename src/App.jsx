@@ -10,12 +10,21 @@ import ProductList from "./components/ProductList";
 function App() {
   const [count, setCount] = useState(0)
 
+  const products = ["Burger", "Pizza", "Fries"];
+  const [cartCount, setCartCount] = useState(0);
+
   function countInc(){
     setCount(count + 1)
   }
 
   function countDec(){
     setCount(count - 1)
+  }
+
+  function addToCart(){
+    setCartCount(cartCount + 1)
+
+    console.log(cartCount)
   }
 
   return (
@@ -32,8 +41,8 @@ function App() {
       {/* BONUS: Exercise 2 */}
       <section className="section">
         <h1 className="title">Exercise 2: Shopping Cart</h1>
-        <CartSummary />
-        <ProductList />
+        <CartSummary cartCount={cartCount}/>
+        <ProductList cartCount={cartCount} products={products} addToCart={addToCart}/>
       </section>
     </div>
   );

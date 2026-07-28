@@ -1,10 +1,9 @@
 import "./cart.css";
 import { useState } from "react";
 
-function ProductList() {
-  const [cartCount, setCartCount] = useState(0);
+import App from "../App";
 
-  const products = ["Burger", "Pizza", "Fries"];
+function ProductList({cartCount, products, addToCart}) {
 
   return (
     <div className="product-list">
@@ -16,7 +15,7 @@ function ProductList() {
             <span style={{color: 'grey'}}>{product}</span>
             <button
               className="add-btn"
-              onClick={() => setCartCount(cart + 1)}
+              onClick={addToCart}
             >
               Add to Cart
             </button>
